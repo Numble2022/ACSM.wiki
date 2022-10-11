@@ -3,5 +3,6 @@
 - https://www.nicebizinfo.com/ep/EP0100M001GE.nice?itgSrch=1078164658
 - https://bizno.net/?query=1078164658
 
-2. 
+2. 1에서 얻은 정보로 상권현황 크롤링
+- https://sg.sbiz.or.kr/godo/stat/upso.sg
 
