@@ -7,7 +7,10 @@
 
 2. 1에서 얻은 정보로 상권현황 크롤링
 - https://sg.sbiz.or.kr/godo/stat/upso.sg
-- https://www.reb.or.kr/r-one/na/ntt/selectNttInfo.do?mi=9509&bbsId=1106&nttSn=44681
+
+3. 상업용부동산 임대동향
+- (간략) https://sg.sbiz.or.kr/godo/stat/rent.sg
+- (상세) https://www.reb.or.kr/r-one/na/ntt/selectNttInfo.do?mi=9509&bbsId=1106&nttSn=44681
 
 <재웅>
 
