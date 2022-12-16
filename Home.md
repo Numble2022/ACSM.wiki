@@ -1,23 +1,27 @@
+![001](https://user-images.githubusercontent.com/109210030/208014241-44a25628-2611-4eca-98df-0679614171d0.jpg)
+![002](https://user-images.githubusercontent.com/109210030/208014312-263d9ba3-e753-42bb-b88d-567de6c514e7.jpg)
+![003](https://user-images.githubusercontent.com/109210030/208014327-970ab9db-b352-447d-be70-a396f1d61fb0.jpg)
+![004](https://user-images.githubusercontent.com/109210030/208014420-0ee037c7-4dd5-4fbf-883d-130b5b32c1c9.jpg)
+![005](https://user-images.githubusercontent.com/109210030/208014439-9c38f0f9-ceee-4b4c-a911-6b7f65099d33.jpg)
+![006](https://user-images.githubusercontent.com/109210030/208014448-b4d20cf1-4f8c-4325-ba89-dc775f2bda7f.jpg)
+![007](https://user-images.githubusercontent.com/109210030/208014453-bfd14cc8-45bc-49b9-b603-304e183e1268.jpg)
+![008](https://user-images.githubusercontent.com/109210030/208014469-75bda7a0-9c52-4f92-90df-1759905f69cf.jpg)
+![009](https://user-images.githubusercontent.com/109210030/208014493-c980d5d6-8c30-42f4-b22d-6836fc128a57.jpg)
+![010](https://user-images.githubusercontent.com/109210030/208014508-4c1d1747-6a29-48ed-bb9d-c5ad9a23f837.jpg)
+![011](https://user-images.githubusercontent.com/109210030/208014520-d16e7fbc-ddd1-4f3e-b1eb-e5af168d3cda.jpg)
+![012](https://user-images.githubusercontent.com/109210030/208014536-fc8c062e-66f2-48a7-ba39-e5317ff14c14.jpg)
+![013](https://user-images.githubusercontent.com/109210030/208014551-9ee64ee9-07f8-4925-9365-812026f1ce60.jpg)
+![014](https://user-images.githubusercontent.com/109210030/208014560-864c6835-94a0-47af-a93d-24b8a868a736.jpg)
+![015](https://user-images.githubusercontent.com/109210030/208014575-77badeaa-6756-4f96-97d5-4bdc1b1a0ec4.jpg)
+![016](https://user-images.githubusercontent.com/109210030/208014586-e7b35ff5-2451-4113-a028-ac0baf994317.jpg)
+![017](https://user-images.githubusercontent.com/109210030/208014600-7a31f488-bff0-4101-bb74-22421e94352e.jpg)
+![018](https://user-images.githubusercontent.com/109210030/208014617-c5ed4d52-edd5-4e91-87c9-5dac60909db2.jpg)
+![019](https://user-images.githubusercontent.com/109210030/208014630-5d5aec6a-dbd5-416b-9c76-c01753da92e8.jpg)
+![020](https://user-images.githubusercontent.com/109210030/208014645-3372210a-4b15-4f47-aedf-3c3ee739552d.jpg)
+![021](https://user-images.githubusercontent.com/109210030/208014656-316c28d0-8dab-446c-b4ff-0d4cd1b9779e.jpg)
+![022](https://user-images.githubusercontent.com/109210030/208014667-d4bc9640-857d-434e-8eb6-01b3122f5212.jpg)
+![023](https://user-images.githubusercontent.com/109210030/208014683-a78a4c16-ec7c-4aae-8009-e7558f936816.jpg)
+![024](https://user-images.githubusercontent.com/109210030/208014705-fab3215c-c177-4ae4-ab23-812f2f31cd42.jpg)
+![025](https://user-images.githubusercontent.com/109210030/208014768-9b220eec-41c7-467c-99f9-bdc1a1153461.jpg)
 
-****1. 데이터 가공 및 분석****
-- 외부에 공개되어 있는 데이터를 직접 수집하고 결합해 새로운 변수를 생성
-    - 예시 : 공공데이터 포털, 서울 열린 데이터 광장 등 업로드 된 공공 데이터 및 뉴스기사, 댓글 등 비정형 데이터
-    - 데이터를 가공해 신규 파생변수를 생성하고 기술통계 분석 및 시각화 등 탐색적 분석을 통한 인사이트 제안
-- 중소기업 휴.폐업 예측 모형 구축
-    - 나이스 제공 데이터에 외부 데이터를 결합해 설명변수로 활용하고 부도 여부를 타겟 변수로 활용
-    - Logistic Regression, Random Forest 등 분류 모델링을 통해 기업 부도를 예측
-    - 평가 지표 : Accuracy, AUC 등
-
-****2. 분석 코드(최종 결과물 기준)****
-
-* 파이썬 : .py 또는 .ipynb / R : .r  (분석 과정에 대한 ‘주석’ 첨가)
-
-****3. 분석 전 과정을 담은 PDF 파일(단, 외부 데이터 사용시 그 출처 반드시 밝힐 것)****
-* 필수적으로 포함해야하는 목차 : 분석 배경(외부 데이터 소개, 도메인 조사), 탐색적 데이터 분석, 데이터 전처리, 모델링, 결과 및 인사이트
-* 페이지 수 자유
-* 데이터 및 모델 세이브 파일은 최종 제출자료에 포함되지 않지만 추후 심사과정에서 요구할 수도 있음
-
-****4. 회고록 링크****
-* Velog, Tistory, Notion, 블로그 등에 자유롭게 작성 후 링크 공유
-* 프로젝트 미션, 고민한 부분, 해결방법, 아쉬운 점, 깨달은 부분(성장한 부분) 등 서술
 
