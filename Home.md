@@ -1,6 +1,3 @@
-# To-do-list
-
-**Step** 1️⃣ 요청 산출물
 
 ****1. 데이터 가공 및 분석****
 - 외부에 공개되어 있는 데이터를 직접 수집하고 결합해 새로운 변수를 생성
@@ -24,43 +21,3 @@
 * Velog, Tistory, Notion, 블로그 등에 자유롭게 작성 후 링크 공유
 * 프로젝트 미션, 고민한 부분, 해결방법, 아쉬운 점, 깨달은 부분(성장한 부분) 등 서술
 
-**Step** 2️⃣ 이메일로 발송
-
-📧 **결과물 제출 이메일   [[numble.challenge@gmail.com](mailto:numble.challenge@gmail.com)](mailto:numble.challenge@gmail.com)**
-
-🔹 **이메일 제목**은 **[나이스 디앤비 챌린지] 중간 결과물 제출, ‘팀 이름’**
-
-🔹 제출할 때 **이메일 본문**에 반드시 기재해주셔야 할 사항은 아래와 같아요.
-1. 팀장 이름/닉네임/메일/핸드폰번호
-2. 팀원 1 이름/닉네임/메일/핸드폰번호
-3. 팀원 2 이름/닉네임/메일/핸드폰번호
-4. 필수 제출 자료 첨부
-
-
-
-
-
-
-
-
-
-<한아>
-1. 사업자등록번호로 주소 및 업종 크롤링  
-- https://www.nicebizinfo.com/ep/EP0100M001GE.nice?itgSrch=1078164658
-- https://bizno.net/?query=1078164658
-
-2. 1에서 얻은 정보로 상권현황 크롤링
-- https://sg.sbiz.or.kr/godo/stat/upso.sg
-
-3. 상업용부동산 임대동향
-- (간략) https://sg.sbiz.or.kr/godo/stat/rent.sg
-- (상세) https://www.reb.or.kr/r-one/na/ntt/selectNttInfo.do?mi=9509&bbsId=1106&nttSn=44681
-
-<재웅>
-
-1. 네이버트렌드랩 검색어 크롤링 코드
-
-
-<윤영>
-
-1. API 크롤링 19일까지 데이터 수집
